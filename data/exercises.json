@@ -1,0 +1,38 @@
+{
+  "IPS": {
+    "name": "Ipsilateral Split Squat (동측)",
+    "description": "앞다리와 같은 쪽 손에 덤벨/케틀벨을 든 split squat.",
+    "primary_targets": ["대퇴사두근 (특히 RF)", "둔근(앞다리 측)"],
+    "stability_demand": "중간",
+    "push_rpe_expected": "7-8",
+    "push_rpe_meta": "n=30, M=7.87, SD=1.55, 중앙값 8 (범위 4-10)",
+    "thesis_findings": [
+      "Peak GRFz(앞발 수직 지면반력) 유의하게 큼 (t=-2.178, p=.038, d=0.398)",
+      "앞다리 RF 평균 활성 더 큼 (p<.001)",
+      "앞발 지면 누름 감각 RPE 더 강함 (Z=-2.763, p=.006, r=0.504)"
+    ],
+    "notes": [
+      "전방 무릎 정렬 유지: 무릎이 두번째 발가락 방향",
+      "골반 수평 유지(앞쪽으로 기울이지 않기)",
+      "앞다리 활성·앞발 출력 강조하고 싶을 때 우선 선택"
+    ]
+  },
+  "CON": {
+    "name": "Contralateral Split Squat (반대측)",
+    "description": "앞다리와 반대쪽 손에 덤벨/케틀벨을 든 split squat.",
+    "primary_targets": ["대퇴사두근 (특히 VL/VM)", "둔근 + 중둔근(반대측)", "체간 안정근"],
+    "stability_demand": "높음",
+    "push_rpe_expected": "6-7",
+    "push_rpe_meta": "n=30, M=6.63, SD=1.35, 중앙값 7 (범위 3-8)",
+    "thesis_findings": [
+      "앞발 ML축 측방 안정성 요구도 큼 (SD GRFx_C, Z=-2.088, p=.037)",
+      "뒷다리 GM·GMed 활성 유의하게 큼 (모두 p<.001)",
+      "체간 회전 저항 → 코어 자극 우수"
+    ],
+    "notes": [
+      "체간 회전 저항 — 코어 활성에 유리",
+      "초보자는 가벼운 무게로 시작",
+      "체간 안정성·둔근 자극 강조하고 싶을 때 우선 선택"
+    ]
+  }
+}
